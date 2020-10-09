@@ -1,1 +1,1 @@
-Release Process
+[Release Process](https://github.com/justifiedsolutions/justPDF/wiki/Release-Process)
