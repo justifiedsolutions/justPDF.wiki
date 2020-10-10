@@ -1,4 +1,4 @@
-1. Update pom.xml on master update maven version
+1. Update release version in pom.xml on master
 1. Update README.md on master with release notes and update maven version
 1. Commit and push to origin
 1. Verify Travis build completes and SonarCloud finds no new issues
