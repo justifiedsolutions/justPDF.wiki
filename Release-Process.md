@@ -6,7 +6,7 @@
 1. Create PR
 1. Merge PR
 1. Create release in GitHub with the appropriate version tag
-1. Approve release
+1. Approve release (shouldn't have to do this now - verify auto release)
    1. Login to Nexus Repository Manager
    1. Select Staging Repositories
    1. Select the release
