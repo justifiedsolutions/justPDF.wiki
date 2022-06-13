@@ -1,5 +1,5 @@
 1. Checkout new branch
-1. Update release version in pom.xml
+1. Update release version in `pom.xml`
 
         mvn versions:set -DnewVersion=1.2.6
         mvn versions:commit
